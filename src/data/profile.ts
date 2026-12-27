@@ -18,7 +18,7 @@ export const profile: Profile = {
   bio: "티엠씨 전산담당 | 요즘 클로드코드 공부중!!",
   image: "/가족사진.jpg",
   links: [
-    { id: "github", title: "** GitHub", url: "https://github.com/plusyeo80" },
+    { id: "daum", title: "** 다음", url: "https://www.daum.net" },
     { id: "linkedin", title: "&& Linkedin", url: "http://besttmc.com" },
     { id: "blog", title: "Blog", url: "https://example.com/blog" },
   ],
