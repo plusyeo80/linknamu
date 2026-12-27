@@ -22,7 +22,7 @@ export default function LinkCard({ id, title, url }: Props) {
         // 가운데 버튼으로 새 탭을 여는 경우도 집계한다.
         if (event.button === 1) recordClick();
       }}
-      className="flex min-h-14 w-full items-center justify-center rounded-xl border border-emerald-900/15 bg-white px-5 py-3 text-center font-medium transition-colors hover:border-emerald-700 hover:bg-emerald-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 dark:border-stone-700 dark:bg-stone-900 dark:hover:border-emerald-500 dark:hover:bg-stone-800"
+      className="glass-card flex min-h-16 w-full items-center justify-center rounded-3xl px-6 py-4 text-center font-semibold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-orange-800 dark:focus-visible:outline-orange-200"
     >
       {title}
     </a>

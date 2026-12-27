@@ -12,14 +12,14 @@ export type Profile = {
   links: LinkItem[];
 };
 
-// TODO: 보여 주기용 더미 값. 실제 이름, 소개, 사진, 링크로 교체
+// TODO: 보여 주기용 더미 값. 실제 링크로 교체
 export const profile: Profile = {
-  name: "여신영",
-  bio: "세계 최고 미남",
-  image: "/profile-placeholder.svg",
+  name: "야리꾸리",
+  bio: "티엠씨 전산담당 | 요즘 클로드코드 공부중!!",
+  image: "/가족사진.jpg",
   links: [
-    { id: "github", title: "GitHub", url: "https://example.com/github" },
-    { id: "linkedin", title: "LinkedIn", url: "https://example.com/linkedin" },
+    { id: "github", title: "** GitHub", url: "https://github.com/plusyeo80" },
+    { id: "linkedin", title: "&& Linkedin", url: "http://besttmc.com" },
     { id: "blog", title: "Blog", url: "https://example.com/blog" },
   ],
 };

@@ -13,21 +13,21 @@ export default function ProfileHeader({ name, bio, image }: Props) {
         <Image
           src={image}
           alt={`${name} 프로필 사진`}
-          width={176}
-          height={176}
+          width={144}
+          height={144}
           priority
-          className="h-44 w-44 rounded-2xl object-cover"
+          className="profile-photo h-36 w-36 rounded-full object-cover"
         />
       ) : (
         <div
           aria-hidden="true"
-          className="flex h-44 w-44 items-center justify-center rounded-2xl bg-emerald-700 text-5xl font-bold text-white"
+          className="profile-photo flex h-36 w-36 items-center justify-center rounded-full bg-orange-800 text-5xl font-semibold text-white"
         >
           {Array.from(name)[0]}
         </div>
       )}
-      <h1 className="mt-5 text-2xl font-bold">{name}</h1>
-      <p className="mt-2 break-keep text-stone-600 dark:text-stone-400">{bio}</p>
+      <h1 className="mt-7 text-[1.75rem] font-bold leading-tight tracking-tight">{name}</h1>
+      <p className="mt-3 break-keep text-[0.9375rem] leading-relaxed text-stone-600 dark:text-stone-300">{bio}</p>
     </header>
   );
 }
