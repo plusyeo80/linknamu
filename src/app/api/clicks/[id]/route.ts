@@ -1,11 +1,5 @@
 import { profile } from "@/data/profile";
-import { getDb } from "@/lib/mongodb";
-
-type ClickDoc = {
-  _id: string;
-  count: number;
-  updatedAt: Date;
-};
+import { getDb, type ClickDoc } from "@/lib/mongodb";
 
 export async function POST(
   _request: Request,
@@ -25,12 +19,12 @@ export async function POST(
       return Response.json({ error: "저장소가 설정되지 않았습니다." }, { status: 503 });
     }
 
-    await db.collection<ClickDoc>("clicks").updateOne(
+    const doc = await db.collection<ClickDoc>("clicks").findOneAndUpdate(
       { _id: id },
       { $inc: { count: 1 }, $set: { updatedAt: new Date() } },
-      { upsert: true },
+      { upsert: true, returnDocument: "after" },
     );
-    return new Response(null, { status: 204 });
+    return Response.json({ count: doc?.count ?? 0 });
   } catch (error) {
     console.error("클릭 저장 실패:", error);
     return Response.json({ error: "클릭을 저장하지 못했습니다." }, { status: 500 });
